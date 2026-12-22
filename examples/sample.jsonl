@@ -1,0 +1,4 @@
+{"method": "GET", "path": "/api/health", "status": 200, "latency_ms": 8.4}
+{"method": "GET", "path": "/api/items", "status": 200, "latency_ms": 42.1}
+{"method": "POST", "path": "/api/checkout", "status": 500, "latency_ms": 310.5}
+{"method": "GET", "path": "/api/items", "status": 404, "latency_ms": 15.0}
